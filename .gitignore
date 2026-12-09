@@ -1,0 +1,21 @@
+# Dependencies & build
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment & secrets (NEVER commit real Firebase keys or service accounts)
+.env
+.env.local
+.env.*.local
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+.firebase
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
