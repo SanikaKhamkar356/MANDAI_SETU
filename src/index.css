@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ms-forest: #0B3B24;
+    --ms-forest-mid: #14532D;
+    --ms-emerald: #059669;
+    --ms-emerald-bright: #10B981;
+    --ms-earth: #F7F5EF;
+    --ms-earth-2: #EFECE4;
+    --ms-harvest: #D97706;
+    --ms-ink: #11241A;
+    --ms-muted: #4A6355;
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+    --safe-top: env(safe-area-inset-top, 0px);
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--ms-earth);
+    color: var(--ms-ink);
+    overflow-x: hidden;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* High-contrast sunlight readability mode for field conditions */
+.sunlight-mode {
+  --ms-earth: #FFFFFF;
+  --ms-earth-2: #F1F5F2;
+  --ms-ink: #04150C;
+  --ms-muted: #1E3A2A;
+}
+
+.sunlight-mode .card-surface {
+  border-color: #0B3B24 !important;
+  box-shadow: 0 2px 0 0 rgba(11, 59, 36, 0.14) !important;
+}
+
+/* Subtle organic grain/grid backdrop */
+.bg-krishi-grid {
+  background-image:
+    radial-gradient(rgba(16, 185, 129, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(247, 245, 239, 0.4), rgba(247, 245, 239, 1));
+  background-size: 20px 20px, 100% 100%;
+}
+
+/* Smooth fade-slide animation */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Shimmer for skeleton loaders */
+@keyframes msShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #e7e3d8 25%, #f3f0e7 50%, #e7e3d8 75%);
+  background-size: 200% 100%;
+  animation: msShimmer 1.4s infinite linear;
+}
+
+/* Safe area bottom padding helper for Vivo Y75 5G & modern Android/iOS */
+.pb-safe {
+  padding-bottom: max(0.625rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Hide scrollbars cleanly in horizontal pill strips while keeping scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

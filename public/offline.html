@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B3B24" />
+    <title>Offline — MANDISETU</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #f7f5ef;
+        color: #11241a;
+        margin: 0;
+        padding: 24px;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .card {
+        max-width: 440px;
+        width: 100%;
+        background: #ffffff;
+        border: 1px solid #d7d1c0;
+        border-radius: 20px;
+        padding: 24px;
+        box-shadow: 0 8px 24px rgba(11, 59, 36, 0.08);
+      }
+      .badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: #fef3c7;
+        color: #92400e;
+        font-size: 12px;
+        font-weight: 700;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 12px 0 8px;
+        color: #0b3b24;
+      }
+      p {
+        font-size: 14px;
+        line-height: 1.5;
+        color: #354e40;
+      }
+      button {
+        margin-top: 16px;
+        width: 100%;
+        min-height: 48px;
+        border: none;
+        border-radius: 12px;
+        background: #0b3b24;
+        color: #ffffff;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <span class="badge">OFFLINE MODE · इंटरनेट बंद आहे</span>
+      <h1>MANDISETU is Offline</h1>
+      <p>
+        Live AGMARKNET mandi rates, AI Advisor queries, and Firestore orders require an active internet connection and cannot be fetched while offline.
+      </p>
+      <p>
+        इंटरनेट कनेक्शन सुरू नसल्याने ताजे बाजारभाव आणि ऑर्डर माहिती उपलब्ध नाही. कृपया नेटवर्क सुरू करून पुन्हा प्रयत्न करा.
+      </p>
+      <button type="button" onclick="window.location.reload()">Retry Connection · पुन्हा प्रयत्न करा</button>
+    </main>
+  </body>
+</html>

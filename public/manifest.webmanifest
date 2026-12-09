@@ -1,0 +1,40 @@
+{
+  "id": "/",
+  "name": "MANDISETU — AI Mandi Intelligence & Collective Selling",
+  "short_name": "MANDISETU",
+  "description": "AI-powered agricultural market intelligence, smart mandi finder, and FPO collective-selling PWA for Indian farmers.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F7F5EF",
+  "theme_color": "#0B3B24",
+  "lang": "en-IN",
+  "categories": ["agriculture", "business", "finance"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
